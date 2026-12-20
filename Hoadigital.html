@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="vi" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chiến Dịch Ưu Đãi Đặc Biệt | Giải Pháp Tăng Trưởng Hiệu Quả</title>
+  <meta name="description" content="Đăng ký ngay để nhận ưu đãi độc quyền và tư vấn giải pháp miễn phí từ đội ngũ chuyên gia." />
+
+  <!-- ===================================================================== -->
+  <!-- VỊ TRÍ GẮN MÃ GOOGLE TAG MANAGER (GTM)                                -->
+  <!-- Dán đoạn mã GTM (<script>...) ngay dưới dòng comment này              -->
+  <!-- ===================================================================== -->
+  <!-- End Google Tag Manager -->
+
+  <!-- ===================================================================== -->
+  <!-- VỊ TRÍ GẮN MÃ GOOGLE ADS / GA4 (gtag.js)                              -->
+  <!-- Dán đoạn mã Global Site Tag (gtag.js) ngay dưới dòng comment này      -->
+  <!-- ===================================================================== -->
+  <!-- End Google Ads Tag -->
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              dark: '#0A2540',
+              primary: '#0F3460',
+              light: '#1E4E8C',
+              teal: '#0D9488',
+              orange: '#F97316',
+              orangeHover: '#EA580C',
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* Hiệu ứng mở mượt mà cho FAQ Accordion */
+    .accordion-content {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.3s ease-out, opacity 0.3s ease-out;
+      opacity: 0;
+    }
+    .accordion-item.active .accordion-content {
+      max-height: 300px;
+      opacity: 1;
+    }
+    .accordion-item.active .accordion-icon {
+      transform: rotate(180deg);
+    }
+    /* Nền pattern nhẹ cho Hero */
+    .hero-pattern {
+      background-color: #0A2540;
+      background-image: radial-gradient(rgba(255, 255, 255, 0.08) 1px, transparent 1px);
+      background-size: 24px 24px;
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased selection:bg-brand-orange/20 selection:text-brand-dark">
+
+  <!-- ===================================================================== -->
+  <!-- VỊ TRÍ GẮN MÃ GOOGLE TAG MANAGER (NOSCRIPT)                           -->
+  <!-- Dán đoạn mã <noscript><iframe ...></iframe></noscript> ngay bên dưới  -->
+  <!-- ===================================================================== -->
+  <!-- End Google Tag Manager (noscript) -->
+
+  <!-- 1. HEADER GỌN GÀNG -->
+  <header class="sticky top-0 z-40 w-full bg-white/95 backdrop-blur border-b border-slate-200/80 shadow-sm">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 sm:h-20">
+        <!-- Logo / Thương hiệu mẫu -->
+        <a href="#" class="flex items-center gap-2.5 group">
+          <div class="w-9 h-9 rounded-xl bg-brand-dark flex items-center justify-center text-white shadow-md group-hover:bg-brand-primary transition-colors">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+            </svg>
+          </div>
+          <span class="font-extrabold text-lg sm:text-xl tracking-tight text-brand-dark">
+            VietGrowth<span class="text-brand-teal">.</span>
+          </span>
+        </a>
+
+        <!-- Menu neo nhanh (Desktop) -->
+        <nav class="hidden md:flex items-center gap-8 text-sm font-semibold text-slate-600">
+          <a href="#loi-ich" class="hover:text-brand-dark transition-colors">Lợi ích</a>
+          <a href="#quy-trinh" class="hover:text-brand-dark transition-colors">Cách hoạt động</a>
+          <a href="#faq" class="hover:text-brand-dark transition-colors">Câu hỏi thường gặp</a>
+        </nav>
+
+        <!-- Nút CTA trên Header -->
+        <a href="#dang-ky" class="inline-flex items-center justify-center px-4 sm:px-5 py-2.5 rounded-xl bg-brand-orange hover:bg-brand-orangeHover text-white text-sm font-bold shadow-md hover:shadow-lg transition-all active:scale-95">
+          Đăng ký ngay
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 2. HERO SECTION (ABOVE THE FOLD) -->
+    <section class="hero-pattern text-white pt-12 pb-16 sm:pt-20 sm:pb-24 lg:pt-24 lg:pb-28 relative overflow-hidden">
+      <!-- Ánh sáng nền nhẹ -->
+      <div class="absolute -top-24 -right-24 w-72 h-72 sm:w-96 sm:h-96 rounded-full bg-brand-teal/20 blur-3xl pointer-events-none"></div>
+      <div class="absolute -bottom-24 -left-24 w-72 h-72 sm:w-96 sm:h-96 rounded-full bg-brand-orange/15 blur-3xl pointer-events-none"></div>
+
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div class="max-w-3xl mx-auto text-center">
+          <!-- Badge ưu đãi -->
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-white/20 text-teal-300 text-xs sm:text-sm font-semibold mb-6">
+            <span class="w-2 h-2 rounded-full bg-brand-teal animate-pulse"></span>
+            Ưu đãi đặc biệt dành riêng cho khách hàng đăng ký online
+          </div>
+
+          <!-- Headline mạnh mẽ -->
+          <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-tight tracking-tight mb-6">
+            Tối Ưu Chi Phí &amp; Bứt Phá Doanh Thu Chỉ Trong <span class="text-brand-teal">30 Ngày</span>
+          </h1>
+
+          <!-- Sub-headline ngắn gọn -->
+          <p class="text-base sm:text-lg text-slate-300 leading-relaxed mb-8 sm:mb-10 max-w-2xl mx-auto">
+            Giải pháp trọn gói giúp bạn tiếp cận đúng khách hàng mục tiêu, tăng tỷ lệ chuyển đổi và tiết kiệm đến 40% ngân sách vận hành ngay từ chiến dịch đầu tiên.
+          </p>
+
+          <!-- Cụm nút CTA -->
+          <div class="flex flex-col sm:flex-row items-center justify-center gap-3.5 sm:gap-4 mb-12 sm:mb-16">
+            <a href="#dang-ky" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-4 rounded-xl bg-brand-orange hover:bg-brand-orangeHover text-white font-bold text-base shadow-lg shadow-orange-500/25 transition-all active:scale-95">
+              Bắt đầu ngay
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+              </svg>
+            </a>
+            <a href="#loi-ich" class="w-full sm:w-auto inline-flex items-center justify-center px-8 py-4 rounded-xl bg-white/10 hover:bg-white/20 border border-white/20 text-white font-semibold text-base transition-all">
+              Tìm hiểu thêm
+            </a>
+          </div>
+
+          <!-- 3 con số chứng minh uy tín -->
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 sm:gap-6 pt-8 border-t border-white/15">
+            <div class="bg-white/5 rounded-2xl p-4 sm:p-5 border border-white/10">
+              <div class="text-2xl sm:text-3xl font-extrabold text-white mb-1">12.500+</div>
+              <div class="text-xs sm:text-sm text-slate-300 font-medium">Khách hàng tin tưởng sử dụng</div>
+            </div>
+            <div class="bg-white/5 rounded-2xl p-4 sm:p-5 border border-white/10">
+              <div class="text-2xl sm:text-3xl font-extrabold text-teal-300 mb-1">4.9/5 ⭐</div>
+              <div class="text-xs sm:text-sm text-slate-300 font-medium">Đánh giá hài lòng thực tế</div>
+            </div>
+            <div class="bg-white/5 rounded-2xl p-4 sm:p-5 border border-white/10">
+              <div class="text-2xl sm:text-3xl font-extrabold text-orange-300 mb-1">&lt; 15 phút</div>
+              <div class="text-xs sm:text-sm text-slate-300 font-medium">Thời gian phản hồi hỗ trợ</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. PHẦN LỢI ÍCH / ĐIỂM NỔI BẬT -->
+    <section id="loi-ich" class="py-16 sm:py-24 bg-white">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-12 sm:mb-16">
+          <span class="text-brand-teal font-bold text-sm uppercase tracking-wider">Vì sao chọn chúng tôi?</span>
+          <h2 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-brand-dark mt-2 mb-4">
+            Giải quyết triệt để rào cản tăng trưởng của bạn
+          </h2>
+          <p class="text-slate-600 text-sm sm:text-base">
+            Tất cả những gì bạn cần để triển khai chiến dịch hiệu quả, minh bạch chi phí và dễ dàng đo lường kết quả.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8">
+          <!-- Card 1 -->
+          <div class="bg-slate-50 rounded-2xl p-6 sm:p-8 border border-slate-200/80 hover:border-brand-teal/50 hover:shadow-xl transition-all duration-300">
+            <div class="w-12 h-12 rounded-xl bg-brand-dark text-white flex items-center justify-center mb-5 shadow-md">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6" />
+              </svg>
+            </div>
+            <h3 class="text-lg sm:text-xl font-bold text-brand-dark mb-3">Tối ưu chi phí quảng cáo</h3>
+            <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+              Loại bỏ hoàn toàn ngân sách lãng phí nhờ quy trình nhắm đúng đối tượng, giảm giá mỗi chuyển đổi xuống mức thấp nhất.
+            </p>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="bg-slate-50 rounded-2xl p-6 sm:p-8 border border-slate-200/80 hover:border-brand-teal/50 hover:shadow-xl transition-all duration-300">
+            <div class="w-12 h-12 rounded-xl bg-brand-teal text-white flex items-center justify-center mb-5 shadow-md">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+              </svg>
+            </div>
+            <h3 class="text-lg sm:text-xl font-bold text-brand-dark mb-3">Triển khai nhanh trong 24h</h3>
+            <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+              Không mất hàng tuần chờ đợi. Hệ thống được thiết lập sẵn sàng, chỉ cần tùy chỉnh theo mục tiêu là có thể chạy ngay.
+            </p>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="bg-slate-50 rounded-2xl p-6 sm:p-8 border border-slate-200/80 hover:border-brand-teal/50 hover:shadow-xl transition-all duration-300">
+            <div class="w-12 h-12 rounded-xl bg-brand-orange text-white flex items-center justify-center mb-5 shadow-md">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+              </svg>
+            </div>
+            <h3 class="text-lg sm:text-xl font-bold text-brand-dark mb-3">Minh bạch &amp; hỗ trợ 1-1</h3>
+            <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+              Báo cáo số liệu trực quan theo thời gian thực cùng đội ngũ chuyên viên đồng hành giải đáp mọi vướng mắc nhanh chóng.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. PHẦN CÁCH HOẠT ĐỘNG (QUY TRÌNH 3 BƯỚC) -->
+    <section id="quy-trinh" class="py-16 sm:py-24 bg-slate-50 border-y border-slate-200/70">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-12 sm:mb-16">
+          <span class="text-brand-orange font-bold text-sm uppercase tracking-wider">Quy trình đơn giản</span>
+          <h2 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-brand-dark mt-2 mb-4">
+            Bắt đầu chỉ với 3 bước dễ dàng
+          </h2>
+          <p class="text-slate-600 text-sm sm:text-base">
+            Thiết kế tối giản để bạn tiết kiệm thời gian và nhanh chóng thấy được hiệu quả thực tế.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 relative">
+          <!-- Bước 1 -->
+          <div class="bg-white rounded-2xl p-6 sm:p-8 shadow-sm border border-slate-200 relative">
+            <div class="w-10 h-10 rounded-full bg-brand-dark text-white font-extrabold flex items-center justify-center text-lg mb-5">1</div>
+            <h3 class="text-lg font-bold text-brand-dark mb-2">Để lại thông tin đăng ký</h3>
+            <p class="text-slate-600 text-sm leading-relaxed">
+              Điền họ tên, số điện thoại/email và chọn nhu cầu bạn đang quan tâm ở biểu mẫu bên dưới chỉ mất 30 giây.
+            </p>
+          </div>
+
+          <!-- Bước 2 -->
+          <div class="bg-white rounded-2xl p-6 sm:p-8 shadow-sm border border-slate-200 relative">
+            <div class="w-10 h-10 rounded-full bg-brand-teal text-white font-extrabold flex items-center justify-center text-lg mb-5">2</div>
+            <h3 class="text-lg font-bold text-brand-dark mb-2">Nhận tư vấn &amp; lộ trình</h3>
+            <p class="text-slate-600 text-sm leading-relaxed">
+              Chuyên viên liên hệ lại trong vòng 15 phút để phân tích bài toán và gửi giải pháp tối ưu kèm ưu đãi riêng.
+            </p>
+          </div>
+
+          <!-- Bước 3 -->
+          <div class="bg-white rounded-2xl p-6 sm:p-8 shadow-sm border border-slate-200 relative">
+            <div class="w-10 h-10 rounded-full bg-brand-orange text-white font-extrabold flex items-center justify-center text-lg mb-5">3</div>
+            <h3 class="text-lg font-bold text-brand-dark mb-2">Triển khai &amp; đo lường</h3>
+            <p class="text-slate-600 text-sm leading-relaxed">
+              Kích hoạt chiến dịch ngay lập tức, theo dõi sát sao các chỉ số chuyển đổi và tối ưu liên tục mỗi ngày.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. PHẦN FORM ĐĂNG KÝ NHẬN ƯU ĐÃI / TƯ VẤN -->
+    <section id="dang-ky" class="py-16 sm:py-24 bg-brand-dark text-white relative overflow-hidden">
+      <div class="absolute top-0 right-0 w-80 h-80 rounded-full bg-brand-teal/15 blur-3xl pointer-events-none"></div>
+
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+          <!-- Cột nội dung thuyết phục -->
+          <div class="lg:col-span-5 text-center lg:text-left">
+            <span class="inline-block px-3 py-1 rounded-full bg-brand-teal/20 text-teal-300 text-xs font-bold uppercase tracking-wider mb-4">
+              Số lượng ưu đãi có hạn
+            </span>
+            <h2 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold leading-tight mb-4">
+              Đăng ký ngay để nhận tư vấn miễn phí
+            </h2>
+            <p class="text-slate-300 text-sm sm:text-base leading-relaxed mb-6">
+              Để lại thông tin của bạn, đội ngũ của chúng tôi sẽ liên hệ hỗ trợ chi tiết và gửi bảng ưu đãi mới nhất dành riêng cho chiến dịch này.
+            </p>
+            <ul class="space-y-3 text-sm text-slate-200 text-left inline-block lg:block">
+              <li class="flex items-center gap-2.5">
+                <svg class="w-5 h-5 text-brand-teal flex-shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                </svg>
+                Tư vấn giải pháp 1-1 hoàn toàn miễn phí
+              </li>
+              <li class="flex items-center gap-2.5">
+                <svg class="w-5 h-5 text-brand-teal flex-shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                </svg>
+                Không phát sinh chi phí ẩn, không ràng buộc
+              </li>
+              <li class="flex items-center gap-2.5">
+                <svg class="w-5 h-5 text-brand-teal flex-shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                </svg>
+                Cam kết phản hồi trong giờ làm việc
+              </li>
+            </ul>
+          </div>
+
+          <!-- Cột Form -->
+          <div class="lg:col-span-7">
+            <div class="bg-white text-slate-800 rounded-2xl p-6 sm:p-8 shadow-2xl">
+              <!-- Form đăng ký -->
+              <form id="leadForm" class="space-y-4">
+                <div>
+                  <label for="fullName" class="block text-sm font-semibold text-slate-700 mb-1.5">
+                    Họ và tên <span class="text-red-500">*</span>
+                  </label>
+                  <input
+                    type="text"
+                    id="fullName"
+                    name="fullName"
+                    required
+                    placeholder="Ví dụ: Nguyễn Văn An"
+                    class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-brand-teal focus:border-brand-teal transition-all"
+                  />
+                </div>
+
+                <div>
+                  <label for="contact" class="block text-sm font-semibold text-slate-700 mb-1.5">
+                    Số điện thoại hoặc Email <span class="text-red-500">*</span>
+                  </label>
+                  <input
+                    type="text"
+                    id="contact"
+                    name="contact"
+                    required
+                    placeholder="0912 345 678 hoặc email@example.com"
+                    class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-brand-teal focus:border-brand-teal transition-all"
+                  />
+                </div>
+
+                <div>
+                  <label for="interest" class="block text-sm font-semibold text-slate-700 mb-1.5">
+                    Nhu cầu quan tâm <span class="text-red-500">*</span>
+                  </label>
+                  <select
+                    id="interest"
+                    name="interest"
+                    required
+                    class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-brand-teal focus:border-brand-teal transition-all"
+                  >
+                    <option value="">-- Chọn nhu cầu của bạn --</option>
+                    <option value="tu-van-chien-dich">Tư vấn triển khai chiến dịch quảng cáo</option>
+                    <option value="toi-uu-chuyen-doi">Tối ưu tỷ lệ chuyển đổi &amp; chi phí</option>
+                    <option value="nhan-uu-dai">Nhận bảng giá &amp; ưu đãi đặc biệt</option>
+                    <option value="khac">Nhu cầu khác</option>
+                  </select>
+                </div>
+
+                <button
+                  type="submit"
+                  class="w-full py-3.5 px-6 rounded-xl bg-brand-orange hover:bg-brand-orangeHover text-white font-bold text-base shadow-lg shadow-orange-500/20 transition-all active:scale-[0.98] mt-2"
+                >
+                  Nhận Ưu Đãi &amp; Tư Vấn Ngay
+                </button>
+
+                <p class="text-xs text-slate-500 text-center flex items-center justify-center gap-1.5 pt-1">
+                  <svg class="w-4 h-4 text-brand-teal flex-shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" />
+                  </svg>
+                  Thông tin của bạn được bảo mật tuyệt đối và không chia sẻ cho bên thứ ba.
+                </p>
+              </form>
+
+              <!-- Thông báo gửi thành công (ẩn mặc định) -->
+              <div id="formSuccess" class="hidden text-center py-6">
+                <div class="w-16 h-16 rounded-full bg-teal-100 text-brand-teal flex items-center justify-center mx-auto mb-4">
+                  <svg class="w-9 h-9" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                  </svg>
+                </div>
+                <h3 class="text-xl font-extrabold text-brand-dark mb-2">Đăng ký thành công!</h3>
+                <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                  Cảm ơn bạn đã quan tâm. Đội ngũ chuyên viên của chúng tôi đã nhận được thông tin và sẽ liên hệ với bạn trong thời gian sớm nhất.
+                </p>
+                <button
+                  type="button"
+                  id="resetFormBtn"
+                  class="inline-flex items-center justify-center px-5 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-semibold text-sm transition-colors"
+                >
+                  Gửi đăng ký khác
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. PHẦN FAQ (CÂU HỎI THƯỜNG GẶP) -->
+    <section id="faq" class="py-16 sm:py-24 bg-white">
+      <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-10 sm:mb-14">
+          <span class="text-brand-teal font-bold text-sm uppercase tracking-wider">Giải đáp nhanh</span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-brand-dark mt-2">
+            Câu hỏi thường gặp
+          </h2>
+        </div>
+
+        <div class="space-y-3.5">
+          <!-- FAQ 1 -->
+          <div class="accordion-item bg-slate-50 border border-slate-200 rounded-2xl overflow-hidden">
+            <button type="button" class="accordion-trigger w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between gap-4 font-bold text-brand-dark text-sm sm:text-base">
+              <span>Đăng ký tư vấn có mất phí không?</span>
+              <svg class="accordion-icon w-5 h-5 text-brand-teal flex-shrink-0 transition-transform duration-300" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+              </svg>
+            </button>
+            <div class="accordion-content px-5 sm:px-6 text-slate-600 text-sm leading-relaxed">
+              <div class="pb-4">
+                Hoàn toàn miễn phí. Bạn sẽ được chuyên viên phân tích nhu cầu và đề xuất lộ trình phù hợp trước khi quyết định có sử dụng dịch vụ hay không.
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ 2 -->
+          <div class="accordion-item bg-slate-50 border border-slate-200 rounded-2xl overflow-hidden">
+            <button type="button" class="accordion-trigger w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between gap-4 font-bold text-brand-dark text-sm sm:text-base">
+              <span>Sau khi điền form, bao lâu tôi sẽ nhận được phản hồi?</span>
+              <svg class="accordion-icon w-5 h-5 text-brand-teal flex-shrink-0 transition-transform duration-300" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+              </svg>
+            </button>
+            <div class="accordion-content px-5 sm:px-6 text-slate-600 text-sm leading-relaxed">
+              <div class="pb-4">
+                Thông thường đội ngũ sẽ liên hệ lại trong vòng 15 phút (giờ hành chính từ Thứ 2 đến Thứ 7). Nếu bạn đăng ký ngoài giờ, chúng tôi sẽ liên hệ ngay đầu giờ sáng hôm sau.
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ 3 -->
+          <div class="accordion-item bg-slate-50 border border-slate-200 rounded-2xl overflow-hidden">
+            <button type="button" class="accordion-trigger w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between gap-4 font-bold text-brand-dark text-sm sm:text-base">
+              <span>Giải pháp này có phù hợp với người mới bắt đầu không?</span>
+              <svg class="accordion-icon w-5 h-5 text-brand-teal flex-shrink-0 transition-transform duration-300" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+              </svg>
+            </button>
+            <div class="accordion-content px-5 sm:px-6 text-slate-600 text-sm leading-relaxed">
+              <div class="pb-4">
+                Có. Mọi quy trình đều được tối giản và có chuyên viên hướng dẫn từng bước, đảm bảo bạn dễ dàng nắm bắt dù chưa có nhiều kinh nghiệm kỹ thuật hay chạy quảng cáo.
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ 4 -->
+          <div class="accordion-item bg-slate-50 border border-slate-200 rounded-2xl overflow-hidden">
+            <button type="button" class="accordion-trigger w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between gap-4 font-bold text-brand-dark text-sm sm:text-base">
+              <span>Thông tin cá nhân của tôi có được bảo mật không?</span>
+              <svg class="accordion-icon w-5 h-5 text-brand-teal flex-shrink-0 transition-transform duration-300" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+              </svg>
+            </button>
+            <div class="accordion-content px-5 sm:px-6 text-slate-600 text-sm leading-relaxed">
+              <div class="pb-4">
+                Chúng tôi cam kết chỉ sử dụng thông tin bạn cung cấp cho mục đích tư vấn chiến dịch theo đúng yêu cầu của bạn, tuyệt đối không mua bán hay chia sẻ cho bên thứ ba.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 7. FOOTER -->
+  <footer class="bg-slate-900 text-slate-400 py-10 sm:py-12 border-t border-slate-800">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+        <div class="text-center md:text-left">
+          <div class="font-extrabold text-lg text-white mb-1">VietGrowth<span class="text-brand-teal">.</span></div>
+          <p class="text-xs sm:text-sm">
+            Địa chỉ: Tầng 5, Tòa nhà Mẫu, Hà Đông, Hà Nội &nbsp;|&nbsp; Hotline: 0900 123 456 &nbsp;|&nbsp; Email: hotro@vietgrowth.vn
+          </p>
+        </div>
+
+        <div class="flex items-center gap-6 text-xs sm:text-sm font-medium">
+          <button type="button" onclick="openPolicyModal('privacy')" class="hover:text-white transition-colors">
+            Chính sách bảo mật
+          </button>
+          <button type="button" onclick="openPolicyModal('terms')" class="hover:text-white transition-colors">
+            Điều khoản sử dụng
+          </button>
+        </div>
+      </div>
+
+      <div class="mt-8 pt-6 border-t border-slate-800 text-center text-xs text-slate-500">
+        &copy; 2026 VietGrowth. Bảo lưu mọi quyền. Trang mẫu phục vụ chạy chiến dịch quảng cáo.
+      </div>
+    </div>
+  </footer>
+
+  <!-- MODAL XEM CHÍNH SÁCH BẢO MẬT / ĐIỀU KHOẢN -->
+  <div id="policyModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/60 backdrop-blur-sm p-4">
+    <div class="bg-white rounded-2xl max-w-lg w-full max-h-[85vh] flex flex-col shadow-2xl overflow-hidden">
+      <div class="flex items-center justify-between px-6 py-4 border-b border-slate-200">
+        <h3 id="modalTitle" class="font-bold text-lg text-brand-dark">Nội dung chính sách</h3>
+        <button type="button" onclick="closePolicyModal()" class="p-1.5 rounded-lg hover:bg-slate-100 text-slate-500 transition-colors" aria-label="Đóng">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+      <div id="modalBody" class="px-6 py-5 text-sm text-slate-600 leading-relaxed overflow-y-auto space-y-3">
+        <!-- Nội dung sẽ được cập nhật bằng JS -->
+      </div>
+      <div class="px-6 py-3 border-t border-slate-200 bg-slate-50 flex justify-end">
+        <button type="button" onclick="closePolicyModal()" class="px-4 py-2 rounded-xl bg-brand-dark text-white text-sm font-semibold hover:bg-brand-primary transition-colors">
+          Đã hiểu
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- JAVASCRIPT TƯƠNG TÁC -->
+  <script>
+    // 1. Xử lý gửi Form (Mock Submit mượt mà)
+    const leadForm = document.getElementById('leadForm');
+    const formSuccess = document.getElementById('formSuccess');
+    const resetFormBtn = document.getElementById('resetFormBtn');
+
+    if (leadForm) {
+      leadForm.addEventListener('submit', function (e) {
+        e.preventDefault();
+
+        // =================================================================
+        // GỢI Ý GẮN SỰ KIỆN CHUYỂN ĐỔI (CONVERSION EVENT) KHI CHẠY THẬT:
+        // Ví dụ:
+        // if (typeof gtag === 'function') {
+        //   gtag('event', 'conversion', { 'send_to': 'AW-XXXXXXX/XXXXXXX' });
+        // }
+        // window.dataLayer = window.dataLayer || [];
+        // window.dataLayer.push({ 'event': 'generate_lead' });
+        // =================================================================
+
+        leadForm.classList.add('hidden');
+        formSuccess.classList.remove('hidden');
+      });
+    }
+
+    if (resetFormBtn) {
+      resetFormBtn.addEventListener('click', function () {
+        leadForm.reset();
+        formSuccess.classList.add('hidden');
+        leadForm.classList.remove('hidden');
+      });
+    }
+
+    // 2. Xử lý FAQ Accordion
+    const accordionItems = document.querySelectorAll('.accordion-item');
+    accordionItems.forEach((item) => {
+      const trigger = item.querySelector('.accordion-trigger');
+      trigger.addEventListener('click', () => {
+        const isActive = item.classList.contains('active');
+        // Đóng các mục khác trước khi mở mục hiện tại
+        accordionItems.forEach((other) => other.classList.remove('active'));
+        if (!isActive) {
+          item.classList.add('active');
+        }
+      });
+    });
+
+    // 3. Xử lý Modal Chính sách bảo mật & Điều khoản sử dụng
+    const policyModal = document.getElementById('policyModal');
+    const modalTitle = document.getElementById('modalTitle');
+    const modalBody = document.getElementById('modalBody');
+
+    const policyContents = {
+      privacy: {
+        title: 'Chính sách bảo mật thông tin',
+        body: `
+          <p><strong>1. Mục đích thu thập thông tin:</strong> Chúng tôi thu thập họ tên, số điện thoại/email và nhu cầu của bạn chỉ nhằm mục đích liên hệ tư vấn và cung cấp thông tin về chiến dịch/dịch vụ bạn đã đăng ký.</p>
+          <p><strong>2. Phạm vi sử dụng:</strong> Thông tin chỉ được sử dụng nội bộ bởi đội ngũ tư vấn. Chúng tôi cam kết không bán, cho thuê hoặc chia sẻ thông tin cá nhân cho bất kỳ bên thứ ba nào vì mục đích thương mại.</p>
+          <p><strong>3. Lưu trữ &amp; bảo mật:</strong> Dữ liệu được lưu trữ an toàn. Bạn có quyền yêu cầu chỉnh sửa hoặc xóa thông tin cá nhân bất kỳ lúc nào bằng cách liên hệ qua email hỗ trợ của chúng tôi.</p>
+        `
+      },
+      terms: {
+        title: 'Điều khoản sử dụng',
+        body: `
+          <p><strong>1. Chấp nhận điều khoản:</strong> Khi truy cập và để lại thông tin trên trang web này, bạn đồng ý tuân thủ các điều khoản sử dụng và chính sách bảo mật của chúng tôi.</p>
+          <p><strong>2. Thông tin trên trang:</strong> Các số liệu và nội dung ưu đãi trên trang mang tính chất minh họa cho chiến dịch. Chi tiết cụ thể sẽ được xác nhận trực tiếp khi chuyên viên tư vấn cho bạn.</p>
+          <p><strong>3. Thay đổi nội dung:</strong> Chúng tôi có quyền cập nhật, điều chỉnh nội dung chương trình hoặc điều khoản sử dụng cho phù hợp với từng giai đoạn triển khai mà không cần báo trước.</p>
+        `
+      }
+    };
+
+    function openPolicyModal(type) {
+      const content = policyContents[type];
+      if (!content) return;
+      modalTitle.textContent = content.title;
+      modalBody.innerHTML = content.body;
+      policyModal.classList.remove('hidden');
+      policyModal.classList.add('flex');
+      document.body.classList.add('overflow-hidden');
+    }
+
+    function closePolicyModal() {
+      policyModal.classList.add('hidden');
+      policyModal.classList.remove('flex');
+      document.body.classList.remove('overflow-hidden');
+    }
+
+    // Đóng modal khi bấm ra ngoài vùng nội dung
+    policyModal.addEventListener('click', (e) => {
+      if (e.target === policyModal) closePolicyModal();
+    });
+  </script>
+</body>
+</html>
